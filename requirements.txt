@@ -1,0 +1,5 @@
+# Third-party runtime dependencies for index_valuation (Python >= 3.9)
+# Social monitoring, delivery_outbox, and author_discovery use Python stdlib only.
+numpy>=1.21
+pandas>=1.5
+requests>=2.28

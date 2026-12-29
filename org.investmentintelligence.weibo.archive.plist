@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>org.investmentintelligence.weibo.archive</string>
+
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/zsh</string>
+    <string>__HOME__/.investment_intelligence/run_weibo_archive_hourly.sh</string>
+  </array>
+
+  <key>WorkingDirectory</key>
+  <string>__HOME__/.investment_intelligence</string>
+
+  <key>RunAtLoad</key>
+  <true/>
+
+  <key>KeepAlive</key>
+  <true/>
+
+  <key>StandardOutPath</key>
+  <string>__HOME__/.investment_intelligence/logs/launchd.out.log</string>
+
+  <key>StandardErrorPath</key>
+  <string>__HOME__/.investment_intelligence/logs/launchd.err.log</string>
+</dict>
+</plist>
